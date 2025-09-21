@@ -1,0 +1,84 @@
+.
+├── .env
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── public
+│   └── vite.svg
+├── README.md
+├── src
+│   ├── .DS_Store
+│   ├── api
+│   │   ├── api.ts
+│   │   ├── projectService.ts
+│   │   └── UserApi.ts
+│   ├── App.css
+│   ├── authUtils.ts
+│   ├── components
+│   │   ├── Brand.tsx
+│   │   ├── ConfirmPasswordField.tsx
+│   │   ├── DrawerAppBar.tsx
+│   │   ├── EmailField.tsx
+│   │   ├── Error.tsx
+│   │   ├── NameField.tsx
+│   │   ├── PasswordField.tsx
+│   │   ├── SignupForm.tsx
+│   │   ├── Spinner.tsx
+│   │   ├── TermsCheckbox.tsx
+│   │   ├── VerificationCard.tsx
+│   │   └── WarningPanel.tsx
+│   ├── constants
+│   │   └── constants.ts
+│   ├── containers
+│   │   ├── AllProjectsContainer.tsx
+│   │   ├── CreatedProjectContainer.tsx
+│   │   ├── CreatedTaskContainer.tsx
+│   │   ├── EditProjectContainer.tsx
+│   │   ├── MainNavigationContainer.tsx
+│   │   ├── ProjectDeleteContainer.tsx
+│   │   └── ProjectDetailsContainer.tsx
+│   ├── CreateRouter.tsx
+│   ├── firebase.tsx
+│   ├── global.d.ts
+│   ├── hooks
+│   │   ├── mapFirebaseSignupError.ts
+│   │   ├── storageSchemas.ts
+│   │   ├── useEmailVerificationPoll.ts
+│   │   └── usePasswordStrength.ts
+│   ├── index.css
+│   ├── index.html
+│   ├── logo.svg
+│   ├── main.tsx
+│   ├── pages
+│   │   ├── AllProjectsPage.tsx
+│   │   ├── DeleteProjectPage.tsx
+│   │   ├── EditProjectPage.tsx
+│   │   ├── Home.tsx
+│   │   ├── MainLayout.tsx
+│   │   ├── NotFound.tsx
+│   │   ├── ProjectDetailsPage.tsx
+│   │   ├── ProjectPage.tsx
+│   │   ├── SignUpPage.tsx
+│   │   └── temp.tsx
+│   ├── react-app-env.d.ts
+│   ├── reportWebVitals.ts
+│   ├── setupTests.ts
+│   ├── store
+│   │   └── redux
+│   │       ├── index.ts
+│   │       ├── projectSlice.ts
+│   │       └── taskSlice.ts
+│   ├── theme.ts
+│   ├── types.ts
+│   ├── validation
+│   │   └── signup.schema.ts
+│   └── vite-env.d.ts
+├── structure.txt
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
+
+12 directories, 70 files
